@@ -7,7 +7,7 @@ lista inicial de equipos:
 - 4 mouses
 - 2 teclados
 ## Precios
-Laptos	20	
+Laptops	20	
 Monitores	15	
 Protectores de pantalla	5	
 Mouses	2	
