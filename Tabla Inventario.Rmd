@@ -1,0 +1,26 @@
+---
+title: "Inventario"
+author: "Nicole Starke"
+date: "2026-12-18"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+library(knitr)
+library(rmarkdown)
+```
+
+```{r}
+#Inventario
+
+Productos <- c("Laptos", "Monitores", "Protectores de pantalla", "Mouses", "Teclados")
+Precio_USD <- c(20, 15, 5, 2, 10)
+En_Stock <- c(3, 2, 5, 4, 2)
+
+Inventario <- data.frame(Productos, Precio_USD, En_Stock)
+knitr::kable(Inventario)
+```
