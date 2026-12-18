@@ -1,4 +1,4 @@
-#Inventario
+# Inventario
 
 lista inicial de equipos:
 - 3 laptops
