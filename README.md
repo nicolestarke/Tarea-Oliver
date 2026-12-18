@@ -1,4 +1,5 @@
-(probando haciendo un inventario para ver que lo que)
+#Inventario
+
 lista inicial de equipos:
 - 3 laptops
 - 2 monitores
